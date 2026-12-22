@@ -1,0 +1,638 @@
+[
+    {
+        "time_seconds": 2,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 3,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 4,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 6,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 8,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 18,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 19,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 22,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 23,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 24,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 25,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 26,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 27,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 28,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 29,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 30,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 32,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 33,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 34,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 35,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 37,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 38,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 56,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 59,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 62,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 63,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 64,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 71,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 72,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 73,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 74,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 75,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 76,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 77,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 78,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 79,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 80,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 81,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 82,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 83,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 111,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 114,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 126,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 129,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 148,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 149,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 150,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 151,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 152,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 153,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 154,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 155,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 156,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 157,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 158,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 159,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 160,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 161,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 173,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 174,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 175,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 176,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 177,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 178,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 179,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 180,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 181,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 182,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 184,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 202,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 206,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 207,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 208,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 209,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 210,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 211,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 216,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 217,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 218,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 219,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 221,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 222,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 223,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 224,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 225,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 226,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 228,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 242,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 247,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 249,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 253,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 270,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 271,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 272,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 273,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 274,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 275,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 276,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 277,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 278,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 279,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 280,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 288,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 289,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 290,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 291,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 305,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 306,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 307,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 308,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 309,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 311,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 312,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 315,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 319,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 322,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 323,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 324,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 325,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 326,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 327,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 328,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 329,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 330,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 331,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 332,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 338,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 339,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 340,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 341,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 342,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 343,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 344,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 345,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 346,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 347,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 348,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 356,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 358,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 359,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 360,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 374,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 375,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 376,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 377,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 378,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 379,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 382,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 383,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 384,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 385,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 386,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 387,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 388,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 389,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 390,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 391,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 392,
+        "type": "possible_scoreboard_change"
+    },
+    {
+        "time_seconds": 393,
+        "type": "possible_scoreboard_change"
+    }
+]

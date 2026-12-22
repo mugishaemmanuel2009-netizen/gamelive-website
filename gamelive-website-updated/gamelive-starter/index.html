@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GameLive — watch mobile football gaming live." />
+  <title>GameLive | Mobile Football Live</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="GameLive home"><span class="brand-mark">G</span> GameLive</a>
+    <nav>
+      <a class="active" href="#live">Live matches</a>
+      <a href="#teams">Teams</a>
+      <a href="#rankings">Rankings</a>
+      <a href="#highlights">Highlights</a>
+      <a href="#how">How it works</a>
+    </nav>
+    <button class="outline-btn" id="hostButton">Start broadcasting</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> MOBILE FOOTBALL GAMING</div>
+        <h1>Every match.<br /><span>Every big moment.</span></h1>
+        <p>Watch DLS and eFootball gameplay live, hear the game audio, and catch the best moments after the match.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#live">Watch live matches <span>→</span></a>
+          <a class="text-btn" href="#how">How it works</a>
+        </div>
+        <div class="hero-note"><span class="tiny-dot"></span> Gameplay broadcasts only — no face camera required.</div>
+      </div>
+      <div class="hero-art">
+        <div class="stadium-glow"></div>
+        <div class="score-card">
+          <div class="score-top"><span class="live-tag">● LIVE</span><span>DEMO MATCH</span></div>
+          <div class="teams">
+            <div><div class="team-badge blue">FC</div><b>BLUE FC</b></div>
+            <strong class="score">2 <small>:</small> 1</strong>
+            <div><div class="team-badge gold">UT</div><b>UNITED</b></div>
+          </div>
+          <div class="match-line"><span>eFootball</span><span>68′</span></div>
+          <div class="fake-pitch"><div class="pitch-circle"></div><div class="pitch-ball">⚽</div></div>
+          <div class="watchers">◉ <b>248</b> watching <span>Sound on</span></div>
+        </div>
+        <div class="floating-label">THE GAME IS LIVE</div>
+      </div>
+    </section>
+
+    <section class="section" id="live">
+      <div class="section-heading">
+        <div><div class="eyebrow">HAPPENING NOW</div><h2>Live matches</h2></div>
+        <span class="section-count"><i></i> <b id="liveCount">2</b> demo streams</span>
+      </div>
+      <div class="match-grid" id="matchGrid">
+        <article class="match-card">
+          <div class="thumbnail dls-thumb"><span class="live-tag">● LIVE</span><span class="game-label">DLS</span><div class="thumb-score">2 — 1</div></div>
+          <div class="card-body"><div class="card-title"><h3>DLS weekend challenge</h3><span class="viewers">◉ 248</span></div><p>Hosted by PlayerOne <span class="sound-label">♫ Game audio</span></p><button class="watch-btn" data-match="DLS weekend challenge">Watch match</button></div>
+        </article>
+        <article class="match-card">
+          <div class="thumbnail efootball-thumb"><span class="live-tag">● LIVE</span><span class="game-label">eFOOTBALL</span><div class="thumb-score">0 — 0</div></div>
+          <div class="card-body"><div class="card-title"><h3>eFootball ranked battle</h3><span class="viewers">◉ 96</span></div><p>Hosted by KIGALI_GAMER <span class="sound-label">♫ Game audio</span></p><button class="watch-btn" data-match="eFootball ranked battle">Watch match</button></div>
+        </article>
+      </div>
+      <p class="demo-note">These are sample cards for the first design. They are not real broadcasts yet.</p>
+    </section>
+
+    <section class="section teams-section" id="teams">
+      <div class="section-heading">
+        <div><div class="eyebrow">BUILD YOUR CLUB</div><h2>Team registration</h2></div>
+        <span class="section-count"><b id="teamCount">0</b> registered teams</span>
+      </div>
+      <div class="team-layout">
+        <form class="team-form" id="teamForm">
+          <div class="form-heading"><h3>Register a team</h3><p>Create your club profile to join the GameLive community.</p></div>
+          <label class="logo-upload" for="teamLogo"><span class="logo-preview" id="logoPreview"><span>LOGO</span></span><span><b>Upload team logo</b><small>PNG, JPG or WEBP · max 2 MB</small></span><span class="upload-action">Choose file</span></label>
+          <input class="visually-hidden" id="teamLogo" type="file" accept="image/png,image/jpeg,image/webp" required>
+          <label for="teamName">Team name <span>*</span></label>
+          <input id="teamName" name="teamName" type="text" maxlength="32" placeholder="e.g. Kigali Strikers" required>
+          <small class="field-hint">Team names must be unique across GameLive.</small>
+          <label for="managerName">Team manager's name <span>*</span></label>
+          <input id="managerName" name="managerName" type="text" maxlength="50" placeholder="Enter manager's full name" required>
+          <label for="teamGame">Choose your game <span>*</span></label>
+          <select id="teamGame" name="teamGame" required>
+            <option value="" disabled selected>Select a game</option>
+            <option value="DLS">DLS</option>
+            <option value="eFootball">eFootball</option>
+            <option value="FC Mobile">FC Mobile</option>
+          </select>
+          <button class="primary-btn register-btn" type="submit">Register team <span>→</span></button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite">Your team details are saved in this browser on this device.</p>
+        </form>
+        <div class="team-directory"><div class="directory-heading"><div><h3>Registered teams</h3><p>Browse the clubs in the competition.</p></div><span class="directory-icon">◎</span></div><div class="team-grid" id="teamGrid"><div class="empty-state">No teams registered yet. Be the first to create a team.</div></div></div>
+      </div>
+    </section>
+
+    <section class="section rankings-section" id="rankings">
+      <div class="section-heading"><div><div class="eyebrow">THE LEADERBOARD</div><h2>Game rankings</h2></div><span class="section-count">Separate standings for each game</span></div>
+      <div class="ranking-toolbar"><div><h3>Team standings</h3><p>Rankings are separated by game.</p></div><label for="rankingGame">Select game<select id="rankingGame"><option value="DLS">DLS</option><option value="eFootball">eFootball</option><option value="FC Mobile">FC Mobile</option></select></label></div>
+      <div class="table-wrap"><table class="ranking-table"><thead><tr><th>#</th><th>TEAM</th><th>PL</th><th>W</th><th>D</th><th>L</th><th>PTS</th></tr></thead><tbody id="rankingBody"><tr><td colspan="7" class="ranking-empty">No teams registered yet.</td></tr></tbody></table></div>
+      <p class="demo-note">New teams start with zero statistics. Match results and automatic points updates will be connected when the competition and match-management backend is built.</p>
+    </section>
+
+    <section class="section highlights-section" id="highlights">
+      <div class="section-heading">
+        <div><div class="eyebrow">DON'T MISS THE MOMENT</div><h2>Match highlights</h2></div>
+        <span class="section-count">Goals · Saves · Best plays</span>
+      </div>
+      <div class="highlight-grid">
+        <article class="highlight-card"><div class="highlight-image goal-image"><span>▶</span><b>GOAL!</b></div><div><h3>Last-minute winner</h3><p>DLS · 00:18 · Demo clip</p></div></article>
+        <article class="highlight-card"><div class="highlight-image save-image"><span>▶</span><b>TOP SAVE</b></div><div><h3>Incredible goalkeeper save</h3><p>eFootball · 00:12 · Demo clip</p></div></article>
+        <article class="highlight-card"><div class="highlight-image skill-image"><span>▶</span><b>SKILL</b></div><div><h3>Perfect attacking move</h3><p>DLS · 00:21 · Demo clip</p></div></article>
+      </div>
+      <p class="demo-note">Later, we will connect recorded broadcasts and a highlight-clipping service here.</p>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="eyebrow">BUILT FOR MOBILE GAMERS</div>
+      <h2>Play on your phone.<br />Let everyone watch.</h2>
+      <div class="steps">
+        <div><span>01</span><h3>Player starts a stream</h3><p>A supported phone broadcasting app captures the game screen and permitted game audio.</p></div>
+        <div><span>02</span><h3>Viewers join the match</h3><p>People open the match page in a browser and watch the live gameplay.</p></div>
+        <div><span>03</span><h3>Best moments are saved</h3><p>Clips can be marked during play or created from the recording after the match.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">G</span> GameLive</a><span>Team registration and local rankings prototype · Real streaming will be connected in the next stage.</span></footer>
+
+  <div class="modal-backdrop" id="modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-btn" id="closeModal" aria-label="Close">×</button>
+      <div class="eyebrow">DEMO PREVIEW</div>
+      <h2 id="modalTitle">Match preview</h2>
+      <div class="preview-screen"><div class="preview-ball">⚽</div><span>LIVE GAMEPLAY PLAYER WILL APPEAR HERE</span></div>
+      <p id="modalText">This starter version is a visual prototype. Live video and audio will be connected in a later step.</p>
+      <button class="primary-btn" id="modalOk">Got it</button>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
